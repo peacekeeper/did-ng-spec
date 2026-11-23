@@ -75,7 +75,7 @@ The following table lists common variants of DIDs:
 | `s`| [perma-cap] | Permanent Capability         |
 
 ::: todo
-Add a column with the actual data type, e.g. pubkey, symkey, digest.
+https://github.com/peacekeeper/did-ng-spec/issues/2 : Add a column with the actual data type, e.g. pubkey, symkey, digest.
 :::
 
 ::: note Variant Semantics

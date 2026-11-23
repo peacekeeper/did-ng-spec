@@ -1,5 +1,5 @@
 ## Security and Privacy Considerations
 
 ::: todo
-Add Security and Privacy Considerations
+https://github.com/peacekeeper/did-ng-spec/issues/8 : Add Security and Privacy Considerations.
 :::

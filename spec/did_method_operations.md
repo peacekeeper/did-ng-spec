@@ -1,6 +1,6 @@
 ## DID Method Operations
 
-### Create (Register)
+   ### Create (Register)
 
 DIDs are created implicitly when various concepts and objects in the Nextgraph
 architecture and protocol are created, such as user identities, documents, etc.
@@ -39,7 +39,7 @@ did:ng:a:rjoQTS4LMBDcuh8CEjmTYrgALeApBg2cgKqyPEuQDUgA
 **Example 2: Multiple variants**
 
 ::: todo
-Add more complex examples using a sequence of variants.
+https://github.com/peacekeeper/did-ng-spec/issues/3 : Add a more complex example using a sequence of variants.
 :::
 
 ### Read (Resolve)
@@ -77,12 +77,12 @@ The following rules apply when resolving a `did:ng` DID to a DID document:
          1. The verification relationship MUST reference the `#key-1` verification method.
 
 ::: todo
-Add more information about the value of the `type` property, and potentially additional
+https://github.com/peacekeeper/did-ng-spec/issues/4 : Add more information about the value of the `type` property, and potentially additional
 properties to be added to the DID document depending on the variant.
 :::
 
 ::: todo
-Fix reference to multibase/multicodec spec, and provide more details.
+https://github.com/peacekeeper/did-ng-spec/issues/5 : Fix the reference to multibase/multicodec spec, and provide more details.
 :::
 
 ::: note Identifier Semantics
@@ -125,12 +125,12 @@ Resolved DID document:
 ```
 
 ::: todo
-Update above example to contain correct `publicKeyMultibase` value
+https://github.com/peacekeeper/did-ng-spec/issues/6 : Update the example to contain correct `publicKeyMultibase` value
 that actually corresponds to the method-specific identifier.
 :::
 
 ::: todo
-Add example for `:i:` to show that it includes the `authentication`
+https://github.com/peacekeeper/did-ng-spec/issues/7 : Add an example for `:i:` to show that it includes the `authentication`
 verification relationship.
 :::
 

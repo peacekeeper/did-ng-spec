@@ -1,7 +1,7 @@
 ## References
 
 ::: todo
-Fix reference throughout the spec.
+https://github.com/peacekeeper/did-ng-spec/issues/9 : Fix references throughout the spec.
 :::
 
 [[spec]]
