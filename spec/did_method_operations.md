@@ -38,10 +38,6 @@ did:ng:a:rjoQTS4LMBDcuh8CEjmTYrgALeApBg2cgKqyPEuQDUgA
 
 **Example 2: Multiple variants (Document)**
 
-::: todo
-https://github.com/peacekeeper/did-ng-spec/issues/3 : Add a more complex example using a sequence of variants.
-:::
-
 Given the following list of tuples:
 
 | Variant Identifier | Variant-Specific data |
