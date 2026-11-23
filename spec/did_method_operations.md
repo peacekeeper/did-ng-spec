@@ -36,11 +36,35 @@ The resulting DID is:
 did:ng:a:rjoQTS4LMBDcuh8CEjmTYrgALeApBg2cgKqyPEuQDUgA
 ```
 
-**Example 2: Multiple variants**
+**Example 2: Multiple variants (Document)**
 
 ::: todo
 https://github.com/peacekeeper/did-ng-spec/issues/3 : Add a more complex example using a sequence of variants.
 :::
+
+Given the following list of tuples:
+
+| Variant Identifier | Variant-Specific data |
+|--------------------|---------------------|
+| `o`          | ```54 AF FF D6 D9 E4 1A 8C F3 AB F7 6B 00 9C 08 DA```<br/>```56 E2 0C 19 BB 46 1B 0F 72 8B BB 6D 02 65 D0 B7``` |
+| `v`          | ```B7 E8 5B 90 A9 D8 4C BD 76 CF BE 5A BE B0 55 41```<br/>```BF 0F 05 AE 8F 49 E6 B8 32 5E 8A 60 4E 69 83 DA``` |
+| `c`          | ```FA 84 A6 6C 8F 2B F2 7B D2 2E 2F DE 23 51 D6 EF```<br/>```74 26 67 4C B7 18 9D 15 8F 1E 09 64 D7 38 20 0A``` |
+| `k`          | ```C0 80 66 25 B3 1C 64 75 AA 3B DF 98 D2 59 FD 46```<br/>```EF 3B 0D 5B D6 20 CF 7A 84 A1 16 4D 82 93 82 04``` |
+| `s`          | ```14 F2 6F 71 7F D2 89 11 4F 8C D3 30 5E 0F 14 50```<br/>```DC FC F9 DD AE C0 A0 A1 FE DE E9 AF D1 ED 0F F9``` |
+| `k`          | ```42 2B AC F3 AB 45 E9 25 91 73 7E 03 2B 8A 93 BC```<br/>```8D A2 44 29 98 F7 63 31 47 7A 7F F4 D3 04 3C A3``` |
+| `l`          | ```2D 99 FE AD 00 FF 35 43 71 AD 64 FF 84 15 DE 1E```<br/>```4E 9C 8C 8E 96 03 2F A4 9D 15 4E 76 8B C8 8F 0B```<br/>```00 00 00 00 00 75 65 2E 68 70 61 72 67 74 78 65```<br/>```6E 0C 04 01 01 00``` |
+
+The resulting DID is:
+
+```
+did:ng:o:t9BlAm27i3IPG0a7GQziVtoInABr96vzjBrk2db_r1QA
+    :v:2oNpTmCKXjK45kmPrgUPv0FVsL5avs92vUzYqZBb6LcA
+    :c:CiA412QJHo8VnRi3TGcmdO_WUSPeLy7Se_Irj2ymhPoA
+    :k:BIKTgk0WoYR6zyDWWw0770b9WdKY3zuqdWQcsyVmgMAA
+    :s:-Q_t0a_p3v6hoMCu3fn83FAUD14w04xPEYnSf3Fv8hQA
+    :k:ozwE0_R_ekcxY_eYKUSijbyTiisDfnORJelFq_OsK0IA
+    :l:AAEBBAxuZXh0Z3JhcGguZXUAAAAAAAuPyIt2ThWdpC8Dlo6MnE4e3hWE_2StcUM1_wCt_pktAA
+```
 
 ### Read (Resolve)
 

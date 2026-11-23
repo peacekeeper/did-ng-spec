@@ -69,7 +69,7 @@ customElements.define("slide-panels",class extends HTMLElement{static get observ
 <h2 id="abstract"><a class="toc-anchor" href="#abstract" >§</a> Abstract</h2>
 <p><code>did:ng</code> is a <a path-0="www.w3.org"path-1="TR"path-2="did-1.1"path-3="#methods"href="https://www.w3.org/TR/did-1.1/#methods" >DID method</a> for <a path-0="nextgraph.eu"path-1=""href="https://nextgraph.eu/" >Nextgraph</a>,
 with the following design goals and properties:</p>
-<div id="todo-91" class="notice todo"><a class="notice-link" href="#todo-91">TODO</a><p><a path-0="github.com"path-1="peacekeeper"path-2="did-ng-spec"path-3="issues"path-4="1"href="https://github.com/peacekeeper/did-ng-spec/issues/1" ><span>https://github.com/peacekeeper/did-ng-spec/issues/1</span></a> : Add more content to the Abstract section.</p>
+<div id="todo-10" class="notice todo"><a class="notice-link" href="#todo-10">TODO</a><p><a path-0="github.com"path-1="peacekeeper"path-2="did-ng-spec"path-3="issues"path-4="1"href="https://github.com/peacekeeper/did-ng-spec/issues/1" ><span>https://github.com/peacekeeper/did-ng-spec/issues/1</span></a> : Add more content to the Abstract section.</p>
 </div>
 <h2 id="overview"><a class="toc-anchor" href="#overview" >§</a> Overview</h2>
 <p>This specification defines the <code>did:ng</code> method for <a class="term-reference" href="#term:decentralized-identifiers">Decentralized Identifiers</a> (DIDs).
@@ -206,7 +206,7 @@ over time:</p>
 </tr>
 </tbody>
 </table>
-<div id="todo-92" class="notice todo"><a class="notice-link" href="#todo-92">TODO</a><p><a path-0="github.com"path-1="peacekeeper"path-2="did-ng-spec"path-3="issues"path-4="2"href="https://github.com/peacekeeper/did-ng-spec/issues/2" ><span>https://github.com/peacekeeper/did-ng-spec/issues/2</span></a> : Add a column with the actual data type, e.g. pubkey, symkey, digest.</p>
+<div id="todo-11" class="notice todo"><a class="notice-link" href="#todo-11">TODO</a><p><a path-0="github.com"path-1="peacekeeper"path-2="did-ng-spec"path-3="issues"path-4="2"href="https://github.com/peacekeeper/did-ng-spec/issues/2" ><span>https://github.com/peacekeeper/did-ng-spec/issues/2</span></a> : Add a column with the actual data type, e.g. pubkey, symkey, digest.</p>
 </div>
 <div id="variant-semantics" class="notice note"><a class="notice-link" href="#variant-semantics">NOTE</a><p>The variant identifier not only indicates the content of the variant-specific data
 and subsequent structure of the identifier, but also carries semantics about the resource
@@ -315,9 +315,57 @@ of tuples, each consisting of a <strong>variant identifier</strong> (<code>varia
 <p>The resulting DID is:</p>
 <pre><code>did:ng:a:rjoQTS4LMBDcuh8CEjmTYrgALeApBg2cgKqyPEuQDUgA
 </code></pre>
-<p><strong>Example 2: Multiple variants</strong></p>
-<div id="todo-93" class="notice todo"><a class="notice-link" href="#todo-93">TODO</a><p><a path-0="github.com"path-1="peacekeeper"path-2="did-ng-spec"path-3="issues"path-4="3"href="https://github.com/peacekeeper/did-ng-spec/issues/3" ><span>https://github.com/peacekeeper/did-ng-spec/issues/3</span></a> : Add a more complex example using a sequence of variants.</p>
+<p><strong>Example 2: Multiple variants (Document)</strong></p>
+<div id="todo-12" class="notice todo"><a class="notice-link" href="#todo-12">TODO</a><p><a path-0="github.com"path-1="peacekeeper"path-2="did-ng-spec"path-3="issues"path-4="3"href="https://github.com/peacekeeper/did-ng-spec/issues/3" ><span>https://github.com/peacekeeper/did-ng-spec/issues/3</span></a> : Add a more complex example using a sequence of variants.</p>
 </div>
+<p>Given the following list of tuples:</p>
+<table>
+<thead>
+<tr>
+<th>Variant Identifier</th>
+<th>Variant-Specific data</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>o</code></td>
+<td><code>54 AF FF D6 D9 E4 1A 8C F3 AB F7 6B 00 9C 08 DA</code><br/><code>56 E2 0C 19 BB 46 1B 0F 72 8B BB 6D 02 65 D0 B7</code></td>
+</tr>
+<tr>
+<td><code>v</code></td>
+<td><code>B7 E8 5B 90 A9 D8 4C BD 76 CF BE 5A BE B0 55 41</code><br/><code>BF 0F 05 AE 8F 49 E6 B8 32 5E 8A 60 4E 69 83 DA</code></td>
+</tr>
+<tr>
+<td><code>c</code></td>
+<td><code>FA 84 A6 6C 8F 2B F2 7B D2 2E 2F DE 23 51 D6 EF</code><br/><code>74 26 67 4C B7 18 9D 15 8F 1E 09 64 D7 38 20 0A</code></td>
+</tr>
+<tr>
+<td><code>k</code></td>
+<td><code>C0 80 66 25 B3 1C 64 75 AA 3B DF 98 D2 59 FD 46</code><br/><code>EF 3B 0D 5B D6 20 CF 7A 84 A1 16 4D 82 93 82 04</code></td>
+</tr>
+<tr>
+<td><code>s</code></td>
+<td><code>14 F2 6F 71 7F D2 89 11 4F 8C D3 30 5E 0F 14 50</code><br/><code>DC FC F9 DD AE C0 A0 A1 FE DE E9 AF D1 ED 0F F9</code></td>
+</tr>
+<tr>
+<td><code>k</code></td>
+<td><code>42 2B AC F3 AB 45 E9 25 91 73 7E 03 2B 8A 93 BC</code><br/><code>8D A2 44 29 98 F7 63 31 47 7A 7F F4 D3 04 3C A3</code></td>
+</tr>
+<tr>
+<td><code>l</code></td>
+<td><code>2D 99 FE AD 00 FF 35 43 71 AD 64 FF 84 15 DE 1E</code><br/><code>4E 9C 8C 8E 96 03 2F A4 9D 15 4E 76 8B C8 8F 0B</code><br/><code>00 00 00 00 00 75 65 2E 68 70 61 72 67 74 78 65</code><br/><code>6E 0C 04 01 01 00</code></td>
+</tr>
+</tbody>
+</table>
+<p>The resulting DID is:</p>
+<pre><code>did:ng:o:t9BlAm27i3IPG0a7GQziVtoInABr96vzjBrk2db_r1QA
+    :v:2oNpTmCKXjK45kmPrgUPv0FVsL5avs92vUzYqZBb6LcA
+    :c:CiA412QJHo8VnRi3TGcmdO_WUSPeLy7Se_Irj2ymhPoA
+    :k:BIKTgk0WoYR6zyDWWw0770b9WdKY3zuqdWQcsyVmgMAA
+    :s:-Q_t0a_p3v6hoMCu3fn83FAUD14w04xPEYnSf3Fv8hQA
+    :k:ozwE0_R_ekcxY_eYKUSijbyTiisDfnORJelFq_OsK0IA
+    :l:AAEBBAxuZXh0Z3JhcGguZXUAAAAAAAuPyIt2ThWdpC8Dlo6MnE4e3hWE_2StcUM1_wCt_pktAA
+</code></pre>
 <h3 id="read-resolve"><a class="toc-anchor" href="#read-resolve" >§</a> Read (Resolve)</h3>
 <p>To resolve a <code>did:ng</code>, the <a path-0="www.w3.org"path-1="TR"path-2="did-resolution"path-3="#resolving"href="https://www.w3.org/TR/did-resolution/#resolving" ><code>resolve()</code> function</a> of the
 W3C [<a class="spec-reference" href="#ref:DID-RESOLUTION">DID-RESOLUTION</a>] specification is used.</p>
@@ -363,10 +411,10 @@ encoded using [[multicodec]].</li>
 </ol>
 </li>
 </ol>
-<div id="todo-94" class="notice todo"><a class="notice-link" href="#todo-94">TODO</a><p><a path-0="github.com"path-1="peacekeeper"path-2="did-ng-spec"path-3="issues"path-4="4"href="https://github.com/peacekeeper/did-ng-spec/issues/4" ><span>https://github.com/peacekeeper/did-ng-spec/issues/4</span></a> : Add more information about the value of the <code>type</code> property, and potentially additional
+<div id="todo-13" class="notice todo"><a class="notice-link" href="#todo-13">TODO</a><p><a path-0="github.com"path-1="peacekeeper"path-2="did-ng-spec"path-3="issues"path-4="4"href="https://github.com/peacekeeper/did-ng-spec/issues/4" ><span>https://github.com/peacekeeper/did-ng-spec/issues/4</span></a> : Add more information about the value of the <code>type</code> property, and potentially additional
 properties to be added to the DID document depending on the variant.</p>
 </div>
-<div id="todo-95" class="notice todo"><a class="notice-link" href="#todo-95">TODO</a><p><a path-0="github.com"path-1="peacekeeper"path-2="did-ng-spec"path-3="issues"path-4="5"href="https://github.com/peacekeeper/did-ng-spec/issues/5" ><span>https://github.com/peacekeeper/did-ng-spec/issues/5</span></a> : Fix the reference to multibase/multicodec spec, and provide more details.</p>
+<div id="todo-14" class="notice todo"><a class="notice-link" href="#todo-14">TODO</a><p><a path-0="github.com"path-1="peacekeeper"path-2="did-ng-spec"path-3="issues"path-4="5"href="https://github.com/peacekeeper/did-ng-spec/issues/5" ><span>https://github.com/peacekeeper/did-ng-spec/issues/5</span></a> : Fix the reference to multibase/multicodec spec, and provide more details.</p>
 </div>
 <div id="identifier-semantics" class="notice note"><a class="notice-link" href="#identifier-semantics">NOTE</a><p>DIDs using the <code>did:ng</code> method are not only used for discovering cryptographic verification
 methods and other technical metadata about a subject, they also directly identify
@@ -398,10 +446,10 @@ in the resolved DID document.</p>
   <span class="token punctuation">]</span>
 <span class="token punctuation">}</span>
 </code></pre>
-<div id="todo-96" class="notice todo"><a class="notice-link" href="#todo-96">TODO</a><p><a path-0="github.com"path-1="peacekeeper"path-2="did-ng-spec"path-3="issues"path-4="6"href="https://github.com/peacekeeper/did-ng-spec/issues/6" ><span>https://github.com/peacekeeper/did-ng-spec/issues/6</span></a> : Update the example to contain correct <code>publicKeyMultibase</code> value
+<div id="todo-15" class="notice todo"><a class="notice-link" href="#todo-15">TODO</a><p><a path-0="github.com"path-1="peacekeeper"path-2="did-ng-spec"path-3="issues"path-4="6"href="https://github.com/peacekeeper/did-ng-spec/issues/6" ><span>https://github.com/peacekeeper/did-ng-spec/issues/6</span></a> : Update the example to contain correct <code>publicKeyMultibase</code> value
 that actually corresponds to the method-specific identifier.</p>
 </div>
-<div id="todo-97" class="notice todo"><a class="notice-link" href="#todo-97">TODO</a><p><a path-0="github.com"path-1="peacekeeper"path-2="did-ng-spec"path-3="issues"path-4="7"href="https://github.com/peacekeeper/did-ng-spec/issues/7" ><span>https://github.com/peacekeeper/did-ng-spec/issues/7</span></a> : Add an example for <code>:i:</code> to show that it includes the <code>authentication</code>
+<div id="todo-16" class="notice todo"><a class="notice-link" href="#todo-16">TODO</a><p><a path-0="github.com"path-1="peacekeeper"path-2="did-ng-spec"path-3="issues"path-4="7"href="https://github.com/peacekeeper/did-ng-spec/issues/7" ><span>https://github.com/peacekeeper/did-ng-spec/issues/7</span></a> : Add an example for <code>:i:</code> to show that it includes the <code>authentication</code>
 verification relationship.</p>
 </div>
 <p><strong>Example 2: DID with <code>did:ng:o</code> variant identifier:</strong> (note: newlines are for display purposes only, the DID is one continuous string)</p>
@@ -502,7 +550,7 @@ the DID itself does not change, which indicates that the concept or object
 identified by the DID is still the same, only the information needed to access
 it has changed.</p>
 <h2 id="security-and-privacy-considerations"><a class="toc-anchor" href="#security-and-privacy-considerations" >§</a> Security and Privacy Considerations</h2>
-<div id="todo-98" class="notice todo"><a class="notice-link" href="#todo-98">TODO</a><p><a path-0="github.com"path-1="peacekeeper"path-2="did-ng-spec"path-3="issues"path-4="8"href="https://github.com/peacekeeper/did-ng-spec/issues/8" ><span>https://github.com/peacekeeper/did-ng-spec/issues/8</span></a> : Add Security and Privacy Considerations.</p>
+<div id="todo-17" class="notice todo"><a class="notice-link" href="#todo-17">TODO</a><p><a path-0="github.com"path-1="peacekeeper"path-2="did-ng-spec"path-3="issues"path-4="8"href="https://github.com/peacekeeper/did-ng-spec/issues/8" ><span>https://github.com/peacekeeper/did-ng-spec/issues/8</span></a> : Add Security and Privacy Considerations.</p>
 </div>
 <h2 id="definitions"><a class="toc-anchor" href="#definitions" >§</a> Definitions</h2>
 <dl>
@@ -553,7 +601,7 @@ in this specification as permitted.</dd>
 <dd>A Verifiable Credential that uses the Data Model defined by the W3C [[spec: W3C-VC]] specification.</dd>
 </dl>
 <h2 id="references"><a class="toc-anchor" href="#references" >§</a> References</h2>
-<div id="todo-99" class="notice todo"><a class="notice-link" href="#todo-99">TODO</a><p><a path-0="github.com"path-1="peacekeeper"path-2="did-ng-spec"path-3="issues"path-4="9"href="https://github.com/peacekeeper/did-ng-spec/issues/9" ><span>https://github.com/peacekeeper/did-ng-spec/issues/9</span></a> : Fix references throughout the spec.</p>
+<div id="todo-18" class="notice todo"><a class="notice-link" href="#todo-18">TODO</a><p><a path-0="github.com"path-1="peacekeeper"path-2="did-ng-spec"path-3="issues"path-4="9"href="https://github.com/peacekeeper/did-ng-spec/issues/9" ><span>https://github.com/peacekeeper/did-ng-spec/issues/9</span></a> : Fix references throughout the spec.</p>
 </div>
 <p>
 <dl class="reference-list">
